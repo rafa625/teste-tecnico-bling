@@ -1,0 +1,19 @@
+{
+    "name": "rafael/teste",
+    "description": "teste",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Rafael",
+            "email": "rafaeladornes@hotmail.com"
+        }
+    ],
+    "require": {
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}
